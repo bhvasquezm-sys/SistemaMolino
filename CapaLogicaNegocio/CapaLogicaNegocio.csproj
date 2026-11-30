@@ -42,6 +42,17 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="logConexion.cs" />
+    <Compile Include="logConstanciaInternamiento.cs" />
+    <Compile Include="logConsultas.cs" />
+    <Compile Include="logFormaPago.cs" />
+    <Compile Include="logGuiaRemision.cs" />
+    <Compile Include="logMateriaPrima.cs" />
+    <Compile Include="logNotaIngreso.cs" />
+    <Compile Include="logOrdenCompra.cs" />
+    <Compile Include="logProveedor.cs" />
+    <Compile Include="logSalidaAbastecimiento.cs" />
+    <Compile Include="logSilo.cs" />
+    <Compile Include="logUbicacionAlmacen.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>
