@@ -41,6 +41,28 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="entConstanciaInternamiento.cs" />
+    <Compile Include="entConsultaExistenciaSilo.cs" />
+    <Compile Include="entConsultaMovimientoAlmacen.cs" />
+    <Compile Include="entConsultaOrdenCompra.cs" />
+    <Compile Include="entDetalleNotaTransferencia.cs" />
+    <Compile Include="entDetalleOrdenCompra.cs" />
+    <Compile Include="entDetalleSalidaAbastecimiento.cs" />
+    <Compile Include="entDetalleSolicitudMateriaPrima.cs" />
+    <Compile Include="entFormaPago.cs" />
+    <Compile Include="entGuiaRemision.cs" />
+    <Compile Include="entLoteMateriaPrima.cs" />
+    <Compile Include="entMateriaPrima.cs" />
+    <Compile Include="entMateriaPrimaStockBajo.cs" />
+    <Compile Include="entNotaIngreso.cs" />
+    <Compile Include="entNotaTransferencia.cs" />
+    <Compile Include="entOrdenCompra.cs" />
+    <Compile Include="entOrdenEnvio.cs" />
+    <Compile Include="entProveedor.cs" />
+    <Compile Include="entSalidaAbastecimiento.cs" />
+    <Compile Include="entSilo.cs" />
+    <Compile Include="entSolicitudMateriaPrima.cs" />
+    <Compile Include="entUbicacionAlmacen.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
