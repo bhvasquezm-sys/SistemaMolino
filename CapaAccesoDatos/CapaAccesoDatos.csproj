@@ -42,7 +42,6 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Conexion.cs" />
-    <Compile Include="datCliente.cs" />
     <Compile Include="datConstanciaInternamiento.cs" />
     <Compile Include="datConsultas.cs" />
     <Compile Include="datFormaPago.cs" />
@@ -50,16 +49,10 @@
     <Compile Include="datMateriaPrima.cs" />
     <Compile Include="datNotaIngreso.cs" />
     <Compile Include="datOrdenCompra.cs" />
-    <Compile Include="datOrdenEnvio.cs" />
-    <Compile Include="datOrdenFabricacion.cs" />
-    <Compile Include="datPedidoVenta.cs" />
-    <Compile Include="datProductoBalanceado.cs" />
     <Compile Include="datProveedor.cs" />
     <Compile Include="datSalidaAbastecimiento.cs" />
     <Compile Include="datSilo.cs" />
-    <Compile Include="datTransportista.cs" />
     <Compile Include="datUbicacionAlmacen.cs" />
-    <Compile Include="datUnidadVehicular.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>

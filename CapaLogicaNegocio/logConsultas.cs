@@ -83,45 +83,5 @@ namespace CapaLogicaNegocio
                 fechaFin,
                 NormalizarFiltroTexto(tipoMovimiento));
         }
-
-        public List<entConsultaPedidoVenta> ConsultarPedidosVenta(DateTime? fechaInicio, DateTime? fechaFin, int? idCliente, string estado)
-        {
-            ValidarRangoFechas(fechaInicio, fechaFin);
-            return datConsultas.Instancia.ConsultarPedidosVenta(
-                fechaInicio,
-                fechaFin,
-                NormalizarFiltroId(idCliente),
-                NormalizarFiltroTexto(estado));
-        }
-
-        public List<entConsultaConstanciaDisponible> ConsultarConstanciasDisponibles(DateTime? fechaInicio, DateTime? fechaFin, int? idCliente)
-        {
-            ValidarRangoFechas(fechaInicio, fechaFin);
-            List<entConsultaConstanciaDisponible> resultado = datConsultas.Instancia.ConsultarConstanciasDisponibles(
-                NormalizarFiltroId(idCliente));
-
-            if (fechaInicio.HasValue)
-            {
-                DateTime ini = fechaInicio.Value.Date;
-                resultado = resultado.Where(x => x.FechaInternamiento.Date >= ini).ToList();
-            }
-            if (fechaFin.HasValue)
-            {
-                DateTime fin = fechaFin.Value.Date;
-                resultado = resultado.Where(x => x.FechaInternamiento.Date <= fin).ToList();
-            }
-
-            return resultado;
-        }
-
-        public List<entConsultaOrdenEnvio> ConsultarOrdenesEnvio(DateTime? fechaInicio, DateTime? fechaFin, int? idCliente, int? idTransportista)
-        {
-            ValidarRangoFechas(fechaInicio, fechaFin);
-            return datConsultas.Instancia.ConsultarOrdenesEnvio(
-                fechaInicio,
-                fechaFin,
-                NormalizarFiltroId(idCliente),
-                NormalizarFiltroId(idTransportista));
-        }
     }
 }

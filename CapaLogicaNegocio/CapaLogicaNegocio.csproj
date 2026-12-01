@@ -41,7 +41,6 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="logCliente.cs" />
     <Compile Include="logConexion.cs" />
     <Compile Include="logConstanciaInternamiento.cs" />
     <Compile Include="logConsultas.cs" />
@@ -50,16 +49,10 @@
     <Compile Include="logMateriaPrima.cs" />
     <Compile Include="logNotaIngreso.cs" />
     <Compile Include="logOrdenCompra.cs" />
-    <Compile Include="logOrdenEnvio.cs" />
-    <Compile Include="logOrdenFabricacion.cs" />
-    <Compile Include="logPedidoVenta.cs" />
-    <Compile Include="logProductoBalanceado.cs" />
     <Compile Include="logProveedor.cs" />
     <Compile Include="logSalidaAbastecimiento.cs" />
     <Compile Include="logSilo.cs" />
-    <Compile Include="logTransportista.cs" />
     <Compile Include="logUbicacionAlmacen.cs" />
-    <Compile Include="logUnidadVehicular.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>
