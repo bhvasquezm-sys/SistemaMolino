@@ -100,6 +100,12 @@
     <Compile Include="FrmFormaPago.Designer.cs">
       <DependentUpon>FrmFormaPago.cs</DependentUpon>
     </Compile>
+    <Compile Include="FrmFormulaNutricional.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmFormulaNutricional.Designer.cs">
+      <DependentUpon>FrmFormulaNutricional.cs</DependentUpon>
+    </Compile>
     <Compile Include="FrmGuiaRemision.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -123,6 +129,12 @@
     </Compile>
     <Compile Include="FrmNotaIngreso.Designer.cs">
       <DependentUpon>FrmNotaIngreso.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmOperarioProduccion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmOperarioProduccion.Designer.cs">
+      <DependentUpon>FrmOperarioProduccion.cs</DependentUpon>
     </Compile>
     <Compile Include="FrmOrdenCompra.cs">
       <SubType>Form</SubType>
@@ -220,6 +232,9 @@
     <EmbeddedResource Include="FrmFormaPago.resx">
       <DependentUpon>FrmFormaPago.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="FrmFormulaNutricional.resx">
+      <DependentUpon>FrmFormulaNutricional.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="FrmGuiaRemision.resx">
       <DependentUpon>FrmGuiaRemision.cs</DependentUpon>
     </EmbeddedResource>
@@ -231,6 +246,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="FrmNotaIngreso.resx">
       <DependentUpon>FrmNotaIngreso.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmOperarioProduccion.resx">
+      <DependentUpon>FrmOperarioProduccion.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="FrmOrdenCompra.resx">
       <DependentUpon>FrmOrdenCompra.cs</DependentUpon>
