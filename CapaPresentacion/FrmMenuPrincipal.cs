@@ -61,10 +61,10 @@ namespace CapaPresentacion
         private void mnuMantMateriaPrima_Click(object sender, EventArgs e) { AbrirFormulario<FrmMateriaPrima>(); }
         private void mnuMantSilo_Click(object sender, EventArgs e) { AbrirFormulario<FrmSilo>(); }
         private void mnuMantUbicacionAlmacen_Click(object sender, EventArgs e) { AbrirFormulario<FrmUbicacionAlmacen>(); }
-        private void mnuMantCliente_Click(object sender, EventArgs e) { MostrarModuloPendiente(); }
-        private void mnuMantProductoBalanceado_Click(object sender, EventArgs e) { MostrarModuloPendiente(); }
-        private void mnuMantTransportista_Click(object sender, EventArgs e) { MostrarModuloPendiente(); }
-        private void mnuMantUnidadVehicular_Click(object sender, EventArgs e) { MostrarModuloPendiente(); }
+        private void mnuMantCliente_Click(object sender, EventArgs e) { AbrirFormulario<FrmCliente>(); }
+        private void mnuMantProductoBalanceado_Click(object sender, EventArgs e) { AbrirFormulario<FrmProductoBalanceado>(); }
+        private void mnuMantTransportista_Click(object sender, EventArgs e) { AbrirFormulario<FrmTransportista>(); }
+        private void mnuMantUnidadVehicular_Click(object sender, EventArgs e) { AbrirFormulario<FrmUnidadVehicular>(); }
         private void mnuMantFormulaNutricional_Click(object sender, EventArgs e) { MostrarModuloPendiente(); }
         private void mnuMantOperarioProduccion_Click(object sender, EventArgs e) { MostrarModuloPendiente(); }
 
@@ -74,9 +74,9 @@ namespace CapaPresentacion
         private void mnuOpConstanciaInternamiento_Click(object sender, EventArgs e) { AbrirFormulario<FrmConstanciaInternamiento>(); }
         private void mnuOpGuiaRemision_Click(object sender, EventArgs e) { AbrirFormulario<FrmGuiaRemision>(); }
 
-        private void mnuOpPedidoVenta_Click(object sender, EventArgs e) { MostrarModuloPendiente(); }
-        private void mnuOpOrdenFabricacion_Click(object sender, EventArgs e) { MostrarModuloPendiente(); }
-        private void mnuOpOrdenEnvio_Click(object sender, EventArgs e) { MostrarModuloPendiente(); }
+        private void mnuOpPedidoVenta_Click(object sender, EventArgs e) { AbrirFormulario<FrmPedidoVenta>(); }
+        private void mnuOpOrdenFabricacion_Click(object sender, EventArgs e) { AbrirFormulario<FrmOrdenFabricacion>(); }
+        private void mnuOpOrdenEnvio_Click(object sender, EventArgs e) { AbrirFormulario<FrmOrdenEnvio>(); }
 
         private void mnuOpSolicitudMateriaPrima_Click(object sender, EventArgs e) { MostrarModuloPendiente(); }
         private void mnuOpLoteProducto_Click(object sender, EventArgs e) { MostrarModuloPendiente(); }
@@ -86,9 +86,9 @@ namespace CapaPresentacion
         private void mnuConsExistenciasSilo_Click(object sender, EventArgs e) { AbrirFormulario<FrmConsultaExistenciasSilo>(); }
         private void mnuConsMovimientosAlmacen_Click(object sender, EventArgs e) { AbrirFormulario<FrmConsultaMovimientosAlmacen>(); }
 
-        private void mnuConsPedidosVenta_Click(object sender, EventArgs e) { MostrarModuloPendiente(); }
-        private void mnuConsConstanciasDisponibles_Click(object sender, EventArgs e) { MostrarModuloPendiente(); }
-        private void mnuConsOrdenesEnvio_Click(object sender, EventArgs e) { MostrarModuloPendiente(); }
+        private void mnuConsPedidosVenta_Click(object sender, EventArgs e) { AbrirFormulario<FrmConsultaPedidosVenta>(); }
+        private void mnuConsConstanciasDisponibles_Click(object sender, EventArgs e) { AbrirFormulario<FrmConsultaConstanciasDisponibles>(); }
+        private void mnuConsOrdenesEnvio_Click(object sender, EventArgs e) { AbrirFormulario<FrmConsultaOrdenesEnvio>(); }
 
         private void mnuConsOrdenesFabricacion_Click(object sender, EventArgs e) { MostrarModuloPendiente(); }
         private void mnuConsLotesProducto_Click(object sender, EventArgs e) { MostrarModuloPendiente(); }
@@ -97,15 +97,15 @@ namespace CapaPresentacion
         private void btnFase1OrdenCompra_Click(object sender, EventArgs e) { AbrirFormulario<FrmOrdenCompra>(); }
         private void btnFase1NotaIngreso_Click(object sender, EventArgs e) { AbrirFormulario<FrmNotaIngreso>(); }
 
-        private void btnFase2PedidoVenta_Click(object sender, EventArgs e) { MostrarModuloPendiente(); }
-        private void btnFase2OrdenFabricacion_Click(object sender, EventArgs e) { MostrarModuloPendiente(); }
+        private void btnFase2PedidoVenta_Click(object sender, EventArgs e) { AbrirFormulario<FrmPedidoVenta>(); }
+        private void btnFase2OrdenFabricacion_Click(object sender, EventArgs e) { AbrirFormulario<FrmOrdenFabricacion>(); }
         private void btnFase2SolicitudMP_Click(object sender, EventArgs e) { MostrarModuloPendiente(); }
         private void btnFase2SalidaAbastecimiento_Click(object sender, EventArgs e) { AbrirFormulario<FrmSalidaAbastecimiento>(); }
         private void btnFase2LoteProducto_Click(object sender, EventArgs e) { MostrarModuloPendiente(); }
         private void btnFase2NotaTransferencia_Click(object sender, EventArgs e) { MostrarModuloPendiente(); }
 
         private void btnFase3ConstanciaInternamiento_Click(object sender, EventArgs e) { AbrirFormulario<FrmConstanciaInternamiento>(); }
-        private void btnFase3OrdenEnvio_Click(object sender, EventArgs e) { MostrarModuloPendiente(); }
+        private void btnFase3OrdenEnvio_Click(object sender, EventArgs e) { AbrirFormulario<FrmOrdenEnvio>(); }
         private void btnFase3GuiaRemision_Click(object sender, EventArgs e) { AbrirFormulario<FrmGuiaRemision>(); }
     }
 }

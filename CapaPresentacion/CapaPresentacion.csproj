@@ -58,6 +58,12 @@
     <Compile Include="FrmConstanciaInternamiento.Designer.cs">
       <DependentUpon>FrmConstanciaInternamiento.cs</DependentUpon>
     </Compile>
+    <Compile Include="FrmConsultaConstanciasDisponibles.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmConsultaConstanciasDisponibles.Designer.cs">
+      <DependentUpon>FrmConsultaConstanciasDisponibles.cs</DependentUpon>
+    </Compile>
     <Compile Include="FrmConsultaExistenciasSilo.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -75,6 +81,18 @@
     </Compile>
     <Compile Include="FrmConsultaOrdenesCompra.Designer.cs">
       <DependentUpon>FrmConsultaOrdenesCompra.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmConsultaOrdenesEnvio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmConsultaOrdenesEnvio.Designer.cs">
+      <DependentUpon>FrmConsultaOrdenesEnvio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmConsultaPedidosVenta.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmConsultaPedidosVenta.Designer.cs">
+      <DependentUpon>FrmConsultaPedidosVenta.cs</DependentUpon>
     </Compile>
     <Compile Include="FrmFormaPago.cs">
       <SubType>Form</SubType>
@@ -111,6 +129,24 @@
     </Compile>
     <Compile Include="FrmOrdenCompra.Designer.cs">
       <DependentUpon>FrmOrdenCompra.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmOrdenEnvio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmOrdenEnvio.Designer.cs">
+      <DependentUpon>FrmOrdenEnvio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmOrdenFabricacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmOrdenFabricacion.Designer.cs">
+      <DependentUpon>FrmOrdenFabricacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmPedidoVenta.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmPedidoVenta.Designer.cs">
+      <DependentUpon>FrmPedidoVenta.cs</DependentUpon>
     </Compile>
     <Compile Include="FrmProductoBalanceado.cs">
       <SubType>Form</SubType>
@@ -163,6 +199,9 @@
     <EmbeddedResource Include="FrmConstanciaInternamiento.resx">
       <DependentUpon>FrmConstanciaInternamiento.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="FrmConsultaConstanciasDisponibles.resx">
+      <DependentUpon>FrmConsultaConstanciasDisponibles.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="FrmConsultaExistenciasSilo.resx">
       <DependentUpon>FrmConsultaExistenciasSilo.cs</DependentUpon>
     </EmbeddedResource>
@@ -171,6 +210,12 @@
     </EmbeddedResource>
     <EmbeddedResource Include="FrmConsultaOrdenesCompra.resx">
       <DependentUpon>FrmConsultaOrdenesCompra.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmConsultaOrdenesEnvio.resx">
+      <DependentUpon>FrmConsultaOrdenesEnvio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmConsultaPedidosVenta.resx">
+      <DependentUpon>FrmConsultaPedidosVenta.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="FrmFormaPago.resx">
       <DependentUpon>FrmFormaPago.cs</DependentUpon>
@@ -189,6 +234,15 @@
     </EmbeddedResource>
     <EmbeddedResource Include="FrmOrdenCompra.resx">
       <DependentUpon>FrmOrdenCompra.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmOrdenEnvio.resx">
+      <DependentUpon>FrmOrdenEnvio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmOrdenFabricacion.resx">
+      <DependentUpon>FrmOrdenFabricacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmPedidoVenta.resx">
+      <DependentUpon>FrmPedidoVenta.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="FrmProductoBalanceado.resx">
       <DependentUpon>FrmProductoBalanceado.cs</DependentUpon>
