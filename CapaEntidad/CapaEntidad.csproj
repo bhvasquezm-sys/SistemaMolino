@@ -41,12 +41,17 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="entCliente.cs" />
     <Compile Include="entConstanciaInternamiento.cs" />
+    <Compile Include="entConsultaConstanciaDisponible.cs" />
     <Compile Include="entConsultaExistenciaSilo.cs" />
     <Compile Include="entConsultaMovimientoAlmacen.cs" />
     <Compile Include="entConsultaOrdenCompra.cs" />
+    <Compile Include="entConsultaOrdenEnvio.cs" />
+    <Compile Include="entConsultaPedidoVenta.cs" />
     <Compile Include="entDetalleNotaTransferencia.cs" />
     <Compile Include="entDetalleOrdenCompra.cs" />
+    <Compile Include="entDetallePedidoVenta.cs" />
     <Compile Include="entDetalleSalidaAbastecimiento.cs" />
     <Compile Include="entDetalleSolicitudMateriaPrima.cs" />
     <Compile Include="entFormaPago.cs" />
@@ -58,11 +63,16 @@
     <Compile Include="entNotaTransferencia.cs" />
     <Compile Include="entOrdenCompra.cs" />
     <Compile Include="entOrdenEnvio.cs" />
+    <Compile Include="entOrdenFabricacion.cs" />
+    <Compile Include="entPedidoVenta.cs" />
+    <Compile Include="entProductoBalanceado.cs" />
     <Compile Include="entProveedor.cs" />
     <Compile Include="entSalidaAbastecimiento.cs" />
     <Compile Include="entSilo.cs" />
     <Compile Include="entSolicitudMateriaPrima.cs" />
+    <Compile Include="entTransportista.cs" />
     <Compile Include="entUbicacionAlmacen.cs" />
+    <Compile Include="entUnidadVehicular.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
