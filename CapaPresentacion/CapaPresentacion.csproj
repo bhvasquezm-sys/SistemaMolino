@@ -46,11 +46,23 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="FrmCliente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmCliente.Designer.cs">
+      <DependentUpon>FrmCliente.cs</DependentUpon>
+    </Compile>
     <Compile Include="FrmConstanciaInternamiento.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="FrmConstanciaInternamiento.Designer.cs">
       <DependentUpon>FrmConstanciaInternamiento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmConsultaConstanciasDisponibles.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmConsultaConstanciasDisponibles.Designer.cs">
+      <DependentUpon>FrmConsultaConstanciasDisponibles.cs</DependentUpon>
     </Compile>
     <Compile Include="FrmConsultaExistenciasSilo.cs">
       <SubType>Form</SubType>
@@ -69,6 +81,18 @@
     </Compile>
     <Compile Include="FrmConsultaOrdenesCompra.Designer.cs">
       <DependentUpon>FrmConsultaOrdenesCompra.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmConsultaOrdenesEnvio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmConsultaOrdenesEnvio.Designer.cs">
+      <DependentUpon>FrmConsultaOrdenesEnvio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmConsultaPedidosVenta.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmConsultaPedidosVenta.Designer.cs">
+      <DependentUpon>FrmConsultaPedidosVenta.cs</DependentUpon>
     </Compile>
     <Compile Include="FrmFormaPago.cs">
       <SubType>Form</SubType>
@@ -106,6 +130,30 @@
     <Compile Include="FrmOrdenCompra.Designer.cs">
       <DependentUpon>FrmOrdenCompra.cs</DependentUpon>
     </Compile>
+    <Compile Include="FrmOrdenEnvio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmOrdenEnvio.Designer.cs">
+      <DependentUpon>FrmOrdenEnvio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmOrdenFabricacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmOrdenFabricacion.Designer.cs">
+      <DependentUpon>FrmOrdenFabricacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmPedidoVenta.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmPedidoVenta.Designer.cs">
+      <DependentUpon>FrmPedidoVenta.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmProductoBalanceado.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmProductoBalanceado.Designer.cs">
+      <DependentUpon>FrmProductoBalanceado.cs</DependentUpon>
+    </Compile>
     <Compile Include="FrmProveedor.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -124,17 +172,35 @@
     <Compile Include="FrmSilo.Designer.cs">
       <DependentUpon>FrmSilo.cs</DependentUpon>
     </Compile>
+    <Compile Include="FrmTransportista.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmTransportista.Designer.cs">
+      <DependentUpon>FrmTransportista.cs</DependentUpon>
+    </Compile>
     <Compile Include="FrmUbicacionAlmacen.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="FrmUbicacionAlmacen.Designer.cs">
       <DependentUpon>FrmUbicacionAlmacen.cs</DependentUpon>
     </Compile>
+    <Compile Include="FrmUnidadVehicular.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmUnidadVehicular.Designer.cs">
+      <DependentUpon>FrmUnidadVehicular.cs</DependentUpon>
+    </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="UtilidadesUI.cs" />
+    <EmbeddedResource Include="FrmCliente.resx">
+      <DependentUpon>FrmCliente.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="FrmConstanciaInternamiento.resx">
       <DependentUpon>FrmConstanciaInternamiento.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmConsultaConstanciasDisponibles.resx">
+      <DependentUpon>FrmConsultaConstanciasDisponibles.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="FrmConsultaExistenciasSilo.resx">
       <DependentUpon>FrmConsultaExistenciasSilo.cs</DependentUpon>
@@ -144,6 +210,12 @@
     </EmbeddedResource>
     <EmbeddedResource Include="FrmConsultaOrdenesCompra.resx">
       <DependentUpon>FrmConsultaOrdenesCompra.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmConsultaOrdenesEnvio.resx">
+      <DependentUpon>FrmConsultaOrdenesEnvio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmConsultaPedidosVenta.resx">
+      <DependentUpon>FrmConsultaPedidosVenta.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="FrmFormaPago.resx">
       <DependentUpon>FrmFormaPago.cs</DependentUpon>
@@ -163,6 +235,18 @@
     <EmbeddedResource Include="FrmOrdenCompra.resx">
       <DependentUpon>FrmOrdenCompra.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="FrmOrdenEnvio.resx">
+      <DependentUpon>FrmOrdenEnvio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmOrdenFabricacion.resx">
+      <DependentUpon>FrmOrdenFabricacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmPedidoVenta.resx">
+      <DependentUpon>FrmPedidoVenta.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmProductoBalanceado.resx">
+      <DependentUpon>FrmProductoBalanceado.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="FrmProveedor.resx">
       <DependentUpon>FrmProveedor.cs</DependentUpon>
     </EmbeddedResource>
@@ -172,8 +256,14 @@
     <EmbeddedResource Include="FrmSilo.resx">
       <DependentUpon>FrmSilo.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="FrmTransportista.resx">
+      <DependentUpon>FrmTransportista.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="FrmUbicacionAlmacen.resx">
       <DependentUpon>FrmUbicacionAlmacen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmUnidadVehicular.resx">
+      <DependentUpon>FrmUnidadVehicular.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
