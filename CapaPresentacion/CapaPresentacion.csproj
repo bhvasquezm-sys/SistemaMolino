@@ -70,11 +70,23 @@
     <Compile Include="FrmConsultaExistenciasSilo.Designer.cs">
       <DependentUpon>FrmConsultaExistenciasSilo.cs</DependentUpon>
     </Compile>
+    <Compile Include="FrmConsultaLotesProducto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmConsultaLotesProducto.Designer.cs">
+      <DependentUpon>FrmConsultaLotesProducto.cs</DependentUpon>
+    </Compile>
     <Compile Include="FrmConsultaMovimientosAlmacen.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="FrmConsultaMovimientosAlmacen.Designer.cs">
       <DependentUpon>FrmConsultaMovimientosAlmacen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmConsultaNotasTransferencia.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmConsultaNotasTransferencia.Designer.cs">
+      <DependentUpon>FrmConsultaNotasTransferencia.cs</DependentUpon>
     </Compile>
     <Compile Include="FrmConsultaOrdenesCompra.cs">
       <SubType>Form</SubType>
@@ -87,6 +99,12 @@
     </Compile>
     <Compile Include="FrmConsultaOrdenesEnvio.Designer.cs">
       <DependentUpon>FrmConsultaOrdenesEnvio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmConsultaOrdenesFabricacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmConsultaOrdenesFabricacion.Designer.cs">
+      <DependentUpon>FrmConsultaOrdenesFabricacion.cs</DependentUpon>
     </Compile>
     <Compile Include="FrmConsultaPedidosVenta.cs">
       <SubType>Form</SubType>
@@ -112,6 +130,12 @@
     <Compile Include="FrmGuiaRemision.Designer.cs">
       <DependentUpon>FrmGuiaRemision.cs</DependentUpon>
     </Compile>
+    <Compile Include="FrmLoteProducto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmLoteProducto.Designer.cs">
+      <DependentUpon>FrmLoteProducto.cs</DependentUpon>
+    </Compile>
     <Compile Include="FrmMateriaPrima.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -129,6 +153,12 @@
     </Compile>
     <Compile Include="FrmNotaIngreso.Designer.cs">
       <DependentUpon>FrmNotaIngreso.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmNotaTransferencia.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmNotaTransferencia.Designer.cs">
+      <DependentUpon>FrmNotaTransferencia.cs</DependentUpon>
     </Compile>
     <Compile Include="FrmOperarioProduccion.cs">
       <SubType>Form</SubType>
@@ -184,6 +214,12 @@
     <Compile Include="FrmSilo.Designer.cs">
       <DependentUpon>FrmSilo.cs</DependentUpon>
     </Compile>
+    <Compile Include="FrmSolicitudMateriaPrima.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmSolicitudMateriaPrima.Designer.cs">
+      <DependentUpon>FrmSolicitudMateriaPrima.cs</DependentUpon>
+    </Compile>
     <Compile Include="FrmTransportista.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -217,14 +253,23 @@
     <EmbeddedResource Include="FrmConsultaExistenciasSilo.resx">
       <DependentUpon>FrmConsultaExistenciasSilo.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="FrmConsultaLotesProducto.resx">
+      <DependentUpon>FrmConsultaLotesProducto.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="FrmConsultaMovimientosAlmacen.resx">
       <DependentUpon>FrmConsultaMovimientosAlmacen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmConsultaNotasTransferencia.resx">
+      <DependentUpon>FrmConsultaNotasTransferencia.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="FrmConsultaOrdenesCompra.resx">
       <DependentUpon>FrmConsultaOrdenesCompra.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="FrmConsultaOrdenesEnvio.resx">
       <DependentUpon>FrmConsultaOrdenesEnvio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmConsultaOrdenesFabricacion.resx">
+      <DependentUpon>FrmConsultaOrdenesFabricacion.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="FrmConsultaPedidosVenta.resx">
       <DependentUpon>FrmConsultaPedidosVenta.cs</DependentUpon>
@@ -238,6 +283,9 @@
     <EmbeddedResource Include="FrmGuiaRemision.resx">
       <DependentUpon>FrmGuiaRemision.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="FrmLoteProducto.resx">
+      <DependentUpon>FrmLoteProducto.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="FrmMateriaPrima.resx">
       <DependentUpon>FrmMateriaPrima.cs</DependentUpon>
     </EmbeddedResource>
@@ -246,6 +294,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="FrmNotaIngreso.resx">
       <DependentUpon>FrmNotaIngreso.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmNotaTransferencia.resx">
+      <DependentUpon>FrmNotaTransferencia.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="FrmOperarioProduccion.resx">
       <DependentUpon>FrmOperarioProduccion.cs</DependentUpon>
@@ -273,6 +324,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="FrmSilo.resx">
       <DependentUpon>FrmSilo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmSolicitudMateriaPrima.resx">
+      <DependentUpon>FrmSolicitudMateriaPrima.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="FrmTransportista.resx">
       <DependentUpon>FrmTransportista.cs</DependentUpon>
