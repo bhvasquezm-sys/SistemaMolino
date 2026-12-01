@@ -123,5 +123,30 @@ namespace CapaLogicaNegocio
                 NormalizarFiltroId(idCliente),
                 NormalizarFiltroId(idTransportista));
         }
+
+        public List<entConsultaOrdenFabricacion> ConsultarOrdenesFabricacion(DateTime? fechaLimiteHasta, string estado)
+        {
+            return datConsultas.Instancia.ConsultarOrdenesFabricacion(
+                fechaLimiteHasta,
+                NormalizarFiltroTexto(estado));
+        }
+
+        public List<entConsultaLoteProducto> ConsultarLotesProducto(DateTime? fechaInicio, DateTime? fechaFin, int? idProducto)
+        {
+            ValidarRangoFechas(fechaInicio, fechaFin);
+            return datConsultas.Instancia.ConsultarLotesProducto(
+                fechaInicio,
+                fechaFin,
+                NormalizarFiltroId(idProducto));
+        }
+
+        public List<entConsultaNotaTransferencia> ConsultarNotasTransferencia(DateTime? fechaInicio, DateTime? fechaFin, string estadoRecepcion)
+        {
+            ValidarRangoFechas(fechaInicio, fechaFin);
+            return datConsultas.Instancia.ConsultarNotasTransferencia(
+                fechaInicio,
+                fechaFin,
+                NormalizarFiltroTexto(estadoRecepcion));
+        }
     }
 }

@@ -38,17 +38,39 @@ namespace CapaLogicaNegocio
 
         public List<entConstanciaInternamiento> BuscarConstanciasValidasPorPedido(int idPedidoVenta, int sacosRequeridos)
         {
+            List<entConstanciaInternamiento> resultado = new List<entConstanciaInternamiento>();
             if (idPedidoVenta <= 0)
-                return new List<entConstanciaInternamiento>();
+                return resultado;
 
-            bool tieneOrdenFabActiva = datOrdenFabricacion.Instancia.Listar()
-                .Any(o => o.IdPedidoVenta == idPedidoVenta && o.Estado != "ANULADO");
-            if (!tieneOrdenFabActiva)
-                return new List<entConstanciaInternamiento>();
+            List<entOrdenFabricacion> ordenesFab = datOrdenFabricacion.Instancia.Listar()
+                .Where(o => o.IdPedidoVenta == idPedidoVenta && o.Estado != "ANULADO")
+                .ToList();
+            if (ordenesFab.Count == 0)
+                return resultado;
 
-            return datConstanciaInternamiento.Instancia.Listar()
+            HashSet<int> idsOrdenFab = new HashSet<int>(ordenesFab.Select(o => o.IdOrdenFabricacion));
+            HashSet<int> idsLotesPedido = new HashSet<int>(
+                datLoteProducto.Instancia.Listar()
+                    .Where(lp => idsOrdenFab.Contains(lp.IdOrdenFabricacion) && lp.Estado == "COMPLETADO")
+                    .Select(lp => lp.IdLoteProducto));
+
+            if (idsLotesPedido.Count == 0)
+                return resultado;
+
+            List<entConstanciaInternamiento> constanciasConfirmadas = datConstanciaInternamiento.Instancia.Listar()
                 .Where(c => c.Estado == "CONFIRMADO" && c.CantidadSacos >= sacosRequeridos)
                 .ToList();
+
+            foreach (entConstanciaInternamiento ci in constanciasConfirmadas)
+            {
+                List<entDetalleNotaTransferencia> detallesNt = datNotaTransferencia.Instancia.ListarDetalle(ci.IdNotaTransferencia);
+                if (detallesNt.Any(d => idsLotesPedido.Contains(d.IdLoteProducto)))
+                {
+                    resultado.Add(ci);
+                }
+            }
+
+            return resultado;
         }
 
         public void ValidarEnvioAutorizado(entOrdenEnvio ent, decimal volumenPedidoToneladas, entUnidadVehicular unidad)

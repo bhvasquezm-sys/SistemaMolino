@@ -46,9 +46,13 @@
     <Compile Include="logConstanciaInternamiento.cs" />
     <Compile Include="logConsultas.cs" />
     <Compile Include="logFormaPago.cs" />
+    <Compile Include="logFormulaNutricional.cs" />
     <Compile Include="logGuiaRemision.cs" />
+    <Compile Include="logLoteProducto.cs" />
     <Compile Include="logMateriaPrima.cs" />
     <Compile Include="logNotaIngreso.cs" />
+    <Compile Include="logNotaTransferencia.cs" />
+    <Compile Include="logOperarioProduccion.cs" />
     <Compile Include="logOrdenCompra.cs" />
     <Compile Include="logOrdenEnvio.cs" />
     <Compile Include="logOrdenFabricacion.cs" />
@@ -57,6 +61,7 @@
     <Compile Include="logProveedor.cs" />
     <Compile Include="logSalidaAbastecimiento.cs" />
     <Compile Include="logSilo.cs" />
+    <Compile Include="logSolicitudMateriaPrima.cs" />
     <Compile Include="logTransportista.cs" />
     <Compile Include="logUbicacionAlmacen.cs" />
     <Compile Include="logUnidadVehicular.cs" />

@@ -254,5 +254,115 @@ namespace CapaAccesoDatos
             }
             return lista;
         }
+
+        public List<entConsultaOrdenFabricacion> ConsultarOrdenesFabricacion(DateTime? fechaLimiteHasta, string estado)
+        {
+            List<entConsultaOrdenFabricacion> lista = new List<entConsultaOrdenFabricacion>();
+            using (SqlConnection cn = Conexion.Instancia.Conectar())
+            using (SqlCommand cmd = new SqlCommand("dbo.sp_Consulta_OrdenesFabricacion", cn))
+            {
+                cmd.CommandType = CommandType.StoredProcedure;
+                cmd.Parameters.AddWithValue("@FechaLimiteHasta", fechaLimiteHasta.HasValue ? (object)fechaLimiteHasta.Value.Date : DBNull.Value);
+                cmd.Parameters.AddWithValue("@Estado", string.IsNullOrWhiteSpace(estado) ? (object)DBNull.Value : estado.Trim());
+                cn.Open();
+                using (SqlDataReader dr = cmd.ExecuteReader())
+                {
+                    while (dr.Read())
+                    {
+                        lista.Add(new entConsultaOrdenFabricacion
+                        {
+                            IdOrdenFabricacion = Convert.ToInt32(dr["IdOrdenFabricacion"]),
+                            NumeroOrdenFab = Convert.ToString(dr["NumeroOrdenFab"]),
+                            FechaEmision = Convert.ToDateTime(dr["FechaEmision"]),
+                            FechaConfirmacionProduccion = dr["FechaConfirmacionProduccion"] == DBNull.Value ? (DateTime?)null : Convert.ToDateTime(dr["FechaConfirmacionProduccion"]),
+                            FechaLimiteEntrega = Convert.ToDateTime(dr["FechaLimiteEntrega"]),
+                            IdPedidoVenta = Convert.ToInt32(dr["IdPedidoVenta"]),
+                            NumeroPedido = Convert.ToString(dr["NumeroPedido"]),
+                            RazonSocialCliente = Convert.ToString(dr["RazonSocialCliente"]),
+                            ProductosRequeridos = dr["ProductosRequeridos"] == DBNull.Value ? string.Empty : Convert.ToString(dr["ProductosRequeridos"]),
+                            CantidadTotalSacos = Convert.ToInt32(dr["CantidadTotalSacos"]),
+                            VolumenRequeridoToneladas = Convert.ToDecimal(dr["VolumenRequeridoToneladas"]),
+                            Estado = Convert.ToString(dr["Estado"]),
+                            Observacion = dr["Observacion"] == DBNull.Value ? string.Empty : Convert.ToString(dr["Observacion"])
+                        });
+                    }
+                }
+            }
+            return lista;
+        }
+
+        public List<entConsultaLoteProducto> ConsultarLotesProducto(DateTime? fechaInicio, DateTime? fechaFin, int? idProducto)
+        {
+            List<entConsultaLoteProducto> lista = new List<entConsultaLoteProducto>();
+            using (SqlConnection cn = Conexion.Instancia.Conectar())
+            using (SqlCommand cmd = new SqlCommand("dbo.sp_Consulta_LotesProducto", cn))
+            {
+                cmd.CommandType = CommandType.StoredProcedure;
+                cmd.Parameters.AddWithValue("@FechaInicio", fechaInicio.HasValue ? (object)fechaInicio.Value.Date : DBNull.Value);
+                cmd.Parameters.AddWithValue("@FechaFin", fechaFin.HasValue ? (object)fechaFin.Value.Date : DBNull.Value);
+                cmd.Parameters.AddWithValue("@IdProducto", idProducto.HasValue && idProducto.Value > 0 ? (object)idProducto.Value : DBNull.Value);
+                cn.Open();
+                using (SqlDataReader dr = cmd.ExecuteReader())
+                {
+                    while (dr.Read())
+                    {
+                        lista.Add(new entConsultaLoteProducto
+                        {
+                            IdLoteProducto = Convert.ToInt32(dr["IdLoteProducto"]),
+                            CodigoLote = Convert.ToString(dr["CodigoLote"]),
+                            FechaElaboracion = Convert.ToDateTime(dr["FechaElaboracion"]),
+                            IdProducto = Convert.ToInt32(dr["IdProducto"]),
+                            CodigoProducto = Convert.ToString(dr["CodigoProducto"]),
+                            NombreProducto = Convert.ToString(dr["NombreProducto"]),
+                            EtapaNutricional = Convert.ToString(dr["EtapaNutricional"]),
+                            NumeroOrdenFab = Convert.ToString(dr["NumeroOrdenFab"]),
+                            NumeroPedido = Convert.ToString(dr["NumeroPedido"]),
+                            OperarioResponsable = Convert.ToString(dr["OperarioResponsable"]),
+                            InsumosCompletos = Convert.ToBoolean(dr["InsumosCompletos"]),
+                            TemperaturaPeletizado = Convert.ToDecimal(dr["TemperaturaPeletizado"]),
+                            CantidadSacos = Convert.ToInt32(dr["CantidadSacos"]),
+                            PesoTotalToneladas = Convert.ToDecimal(dr["PesoTotalToneladas"]),
+                            TrazabilidadLotesInsumos = dr["TrazabilidadLotesInsumos"] == DBNull.Value ? string.Empty : Convert.ToString(dr["TrazabilidadLotesInsumos"]),
+                            Estado = Convert.ToString(dr["Estado"])
+                        });
+                    }
+                }
+            }
+            return lista;
+        }
+
+        public List<entConsultaNotaTransferencia> ConsultarNotasTransferencia(DateTime? fechaInicio, DateTime? fechaFin, string estadoRecepcion)
+        {
+            List<entConsultaNotaTransferencia> lista = new List<entConsultaNotaTransferencia>();
+            using (SqlConnection cn = Conexion.Instancia.Conectar())
+            using (SqlCommand cmd = new SqlCommand("dbo.sp_Consulta_NotasTransferencia", cn))
+            {
+                cmd.CommandType = CommandType.StoredProcedure;
+                cmd.Parameters.AddWithValue("@FechaInicio", fechaInicio.HasValue ? (object)fechaInicio.Value.Date : DBNull.Value);
+                cmd.Parameters.AddWithValue("@FechaFin", fechaFin.HasValue ? (object)fechaFin.Value.Date : DBNull.Value);
+                cmd.Parameters.AddWithValue("@EstadoRecepcion", string.IsNullOrWhiteSpace(estadoRecepcion) ? (object)DBNull.Value : estadoRecepcion.Trim());
+                cn.Open();
+                using (SqlDataReader dr = cmd.ExecuteReader())
+                {
+                    while (dr.Read())
+                    {
+                        lista.Add(new entConsultaNotaTransferencia
+                        {
+                            IdNotaTransferencia = Convert.ToInt32(dr["IdNotaTransferencia"]),
+                            NumeroNota = Convert.ToString(dr["NumeroNota"]),
+                            FechaEmision = Convert.ToDateTime(dr["FechaEmision"]),
+                            LotesIncluidos = dr["LotesIncluidos"] == DBNull.Value ? string.Empty : Convert.ToString(dr["LotesIncluidos"]),
+                            CantidadTotalSacos = Convert.ToInt32(dr["CantidadTotalSacos"]),
+                            EstadoRecepcionAlmacen = Convert.ToString(dr["EstadoRecepcionAlmacen"]),
+                            ObservacionAlmacen = dr["ObservacionAlmacen"] == DBNull.Value ? string.Empty : Convert.ToString(dr["ObservacionAlmacen"]),
+                            FechaRecepcionAlmacen = dr["FechaRecepcionAlmacen"] == DBNull.Value ? (DateTime?)null : Convert.ToDateTime(dr["FechaRecepcionAlmacen"]),
+                            Estado = Convert.ToString(dr["Estado"]),
+                            NumeroConstanciaInternamiento = dr["NumeroConstanciaInternamiento"] == DBNull.Value ? string.Empty : Convert.ToString(dr["NumeroConstanciaInternamiento"])
+                        });
+                    }
+                }
+            }
+            return lista;
+        }
     }
 }
